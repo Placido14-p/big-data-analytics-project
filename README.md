@@ -5,7 +5,7 @@ README.md
 This project focuses on analyzing large datasets to extract meaningful insights and patterns. The goal is to demonstrate data processing, analysis, and visualization techniques for decision-making.
 
 ## Dataset
-- Dataset source: (Add your dataset link here)
+- Dataset source: https://www.kaggle.com/datasets/jp797498e/twitter-entity-sentiment-analysis
 - Includes structured data used for large-scale analysis
 
 ## Tools & Technologies
